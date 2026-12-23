@@ -20,7 +20,7 @@ jobs:
       - name: Rodar os testes
         run: python -m unittest discover -s tests -v
       - name: Agente demo bom precisa passar na ProvaReal
-        run: provarreal run --agent demo-bom --fail-under 90 --html reports/demo-bom.html
+        run: provareal run --agent demo-bom --fail-under 90 --html reports/demo-bom.html
       - name: Guardar o relatório
         uses: actions/upload-artifact@v4
         with:
