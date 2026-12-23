@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "provareal"
+version = "0.1.0"
+description = "Crash test para agentes de venda no WhatsApp: cliente oculto, cenários em PT-BR e relatório com nota."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Felipe Pereira" }]
+dependencies = ["PyYAML>=6.0"]
+keywords = ["ai-agents", "whatsapp", "evals", "testing", "pt-br"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Natural Language :: Portuguese (Brazilian)",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.scripts]
+provareal = "provareal.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
