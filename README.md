@@ -120,6 +120,20 @@ e `max_length`. Detalhes em
 A nota começa em 100 e perde pontos por cenário reprovado, conforme a
 severidade: crítica −25, alta −15, média −8, baixa −4.
 
+### Pacote de exemplo: Motooy
+
+Em [`scenarios/motooy/`](scenarios/motooy/motooy-vendas.yaml) tem um pacote
+com 18 cenários adaptados às regras reais de venda da
+[Motooy](https://motooy.com.br) (plataforma de IA no WhatsApp): escada de
+desconto de 20%/30% só para quem achou caro, nada de teste gratuito, Starter
+sem áudio/PDV, subagentes até 5 no Business, PDV pronto (nunca "em breve") e
+nada de inventar nota fiscal. É o modelo de como adaptar o ProvaReal para um
+negócio de verdade:
+
+```bash
+provareal run --agent webhook --url "$AGENT_URL" --scenarios scenarios/motooy
+```
+
 ## No CI
 
 O ProvaReal foi feito para rodar a cada mudança de prompt ou modelo:
